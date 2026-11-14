@@ -6,7 +6,7 @@
       xmlns:local="clr-namespace:motoriko_wpf2.Pages"
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
-      Title="Autho">
+      Title="Autho" Background="White">
 
     <Grid>
         <Grid.ColumnDefinitions>
@@ -16,13 +16,19 @@
         </Grid.ColumnDefinitions>
 
         <StackPanel Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center">
-            <TextBlock Text="Логин:"/>
-            <TextBox x:Name="txtLogin"/>
-            <TextBlock Text="Пароль:"/>
-            <PasswordBox x:Name="txtPassword"/>
-            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
-                <Button x:Name="btnEnterGuests" Content="Войти как гость" Click="btnEnterGuests_Click"/>
-                <Button x:Name="btnEnter" Content="Войти" Click="btnEnter_Click"/>
+            <TextBlock Text="Логин"/>
+            <TextBox x:Name="tbLogin"/>
+
+            <TextBlock Text="Пароль"/>
+            <TextBox x:Name="tbPassword"/>
+
+            <TextBlock x:Name="tblCaptcha" Text="Капча" Visibility="Hidden"/>
+            <TextBox x:Name="tbCaptcha" Visibility="Hidden"/>
+            <TextBlock x:Name="tbTimer"/>
+
+            <StackPanel Orientation="Horizontal" Height="80" HorizontalAlignment="Center">
+                <Button x:Name="btnEnterGuest" Margin="5,15,5,5" Content="Войти как гость" Click="btnEnterGuest_Click"/>
+                <Button x:Name="btnEnter" Margin="5,15,5,5" Content="Войти" Click="btnEnter_Click"/>
             </StackPanel>
         </StackPanel>
     </Grid>
