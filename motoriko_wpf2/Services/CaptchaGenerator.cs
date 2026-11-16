@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Text;
 
-namespace motorko_wpf2.Services
+namespace motoriko_wpf2.Services
 {
     public class CaptchaGenerator
     {

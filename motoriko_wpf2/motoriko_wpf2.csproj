@@ -35,9 +35,16 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="EntityFramework, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.5.0.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
     <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
     <Reference Include="System.Data" />
+    <Reference Include="System.Data.Entity" />
     <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
     <Reference Include="System.Xml" />
     <Reference Include="Microsoft.CSharp" />
     <Reference Include="System.Core" />
@@ -56,9 +63,48 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </ApplicationDefinition>
-    <Compile Include="Models\User.cs" />
+    <Compile Include="Models\AvtobazaModel.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AvtobazaModel.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\AvtobazaModel.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AvtobazaModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\AvtobazaModel.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AvtobazaModel.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Cars.cs">
+      <DependentUpon>AvtobazaModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Clients.cs">
+      <DependentUpon>AvtobazaModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Drivers.cs">
+      <DependentUpon>AvtobazaModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Notifications.cs">
+      <DependentUpon>AvtobazaModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Requests.cs">
+      <DependentUpon>AvtobazaModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\sysdiagrams.cs">
+      <DependentUpon>AvtobazaModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Trips.cs">
+      <DependentUpon>AvtobazaModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Users.cs">
+      <DependentUpon>AvtobazaModel.tt</DependentUpon>
+    </Compile>
     <Compile Include="Services\CaptchaGenerator.cs" />
     <Compile Include="Services\Hash.cs" />
+    <Compile Include="Services\Helper.cs" />
     <Page Include="MainWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
@@ -104,6 +150,14 @@
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
+    <EntityDeploy Include="Models\AvtobazaModel.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>AvtobazaModel.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <None Include="Models\AvtobazaModel.edmx.diagram">
+      <DependentUpon>AvtobazaModel.edmx</DependentUpon>
+    </None>
+    <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -118,6 +172,21 @@
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Resources\Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Models\AvtobazaModel.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>AvtobazaModel.Context.cs</LastGenOutput>
+      <DependentUpon>AvtobazaModel.edmx</DependentUpon>
+    </Content>
+    <Content Include="Models\AvtobazaModel.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>AvtobazaModel.edmx</DependentUpon>
+      <LastGenOutput>AvtobazaModel.cs</LastGenOutput>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

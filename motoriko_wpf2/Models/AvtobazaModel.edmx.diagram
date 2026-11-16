@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="a400cc26a9644098a6c7757b4f01dd02" Name="Diagram1">
+        <EntityTypeShape EntityType="AvtobazaDBModel.Cars" Width="1.5" PointX="6" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AvtobazaDBModel.Clients" Width="1.5" PointX="0.75" PointY="4.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="AvtobazaDBModel.Drivers" Width="1.5" PointX="6" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="AvtobazaDBModel.Notifications" Width="1.5" PointX="5.25" PointY="4.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="AvtobazaDBModel.Requests" Width="1.5" PointX="3" PointY="4.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="AvtobazaDBModel.sysdiagrams" Width="1.5" PointX="0.75" PointY="8.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="AvtobazaDBModel.Trips" Width="1.5" PointX="8.25" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="AvtobazaDBModel.Users" Width="1.5" PointX="2.75" PointY="8.25" IsExpanded="true" />
+        <AssociationConnector Association="AvtobazaDBModel.FK__Trips__ID_Cars__2E1BDC42" ManuallyRouted="false" />
+        <AssociationConnector Association="AvtobazaDBModel.FK__Requests__ID_Cli__2A4B4B5E" ManuallyRouted="false" />
+        <AssociationConnector Association="AvtobazaDBModel.FK__Trips__ID_Driver__2F10007B" ManuallyRouted="false" />
+        <AssociationConnector Association="AvtobazaDBModel.FK__Notificat__ID_Re__31EC6D26" ManuallyRouted="false" />
+        <AssociationConnector Association="AvtobazaDBModel.FK__Trips__ID_Reques__2D27B809" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

@@ -2,7 +2,7 @@
 using System.Security.Cryptography;
 using System.Text;
 
-namespace motorko_wpf2.Services
+namespace motoriko_wpf2.Services
 {
     public class Hash
     {
