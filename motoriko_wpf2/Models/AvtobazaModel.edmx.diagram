@@ -4,7 +4,7 @@
   <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
     <!-- Diagram content (shape and connector positions) -->
     <edmx:Diagrams>
-      <Diagram DiagramId="a400cc26a9644098a6c7757b4f01dd02" Name="Diagram1">
+      <Diagram DiagramId="a400cc26a9644098a6c7757b4f01dd02" Name="Diagram1" ZoomLevel="86">
         <EntityTypeShape EntityType="AvtobazaDBModel.Cars" Width="1.5" PointX="6" PointY="0.75" IsExpanded="true" />
         <EntityTypeShape EntityType="AvtobazaDBModel.Clients" Width="1.5" PointX="0.75" PointY="4.375" IsExpanded="true" />
         <EntityTypeShape EntityType="AvtobazaDBModel.Drivers" Width="1.5" PointX="6" PointY="7.875" IsExpanded="true" />
@@ -18,6 +18,7 @@
         <AssociationConnector Association="AvtobazaDBModel.FK__Trips__ID_Driver__2F10007B" ManuallyRouted="false" />
         <AssociationConnector Association="AvtobazaDBModel.FK__Notificat__ID_Re__31EC6D26" ManuallyRouted="false" />
         <AssociationConnector Association="AvtobazaDBModel.FK__Trips__ID_Reques__2D27B809" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="AvtobazaDBModel.LoginHistory" Width="1.5" PointX="0.75" PointY="0.75" />
       </Diagram>
     </edmx:Diagrams>
   </edmx:Designer>

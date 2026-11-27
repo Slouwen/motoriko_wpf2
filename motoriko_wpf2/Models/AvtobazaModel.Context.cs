@@ -33,5 +33,6 @@ namespace motoriko_wpf2.Models
         public DbSet<sysdiagrams> sysdiagrams { get; set; }
         public DbSet<Trips> Trips { get; set; }
         public DbSet<Users> Users { get; set; }
+        public DbSet<LoginHistory> LoginHistory { get; set; }
     }
 }

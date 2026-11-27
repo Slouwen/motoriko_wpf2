@@ -15,7 +15,7 @@
             <ColumnDefinition Width="260"/>
         </Grid.ColumnDefinitions>
 
-        <StackPanel Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center">
+        <StackPanel Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" Cursor="">
             <TextBlock Text="Логин"/>
             <TextBox x:Name="tbLogin"/>
 
@@ -24,7 +24,17 @@
 
             <TextBlock x:Name="tblCaptcha" Text="Капча" Visibility="Hidden"/>
             <TextBox x:Name="tbCaptcha" Visibility="Hidden"/>
-            <TextBlock x:Name="tbTimer"/>
+
+            <TextBlock x:Name="tblAttemptsLeft" Text="" Foreground="DarkRed" FontWeight="Bold"/>
+            <TextBlock x:Name="tbTimer" 
+           Text="" 
+           Foreground="Red" 
+           FontWeight="Bold" 
+           Visibility="Hidden"
+           TextWrapping="Wrap"
+           MaxWidth="400"
+           HorizontalAlignment="Center"
+           TextAlignment="Center"/>
 
             <StackPanel Orientation="Horizontal" Height="80" HorizontalAlignment="Center">
                 <Button x:Name="btnEnterGuest" Margin="5,15,5,5" Content="Войти как гость" Click="btnEnterGuest_Click"/>

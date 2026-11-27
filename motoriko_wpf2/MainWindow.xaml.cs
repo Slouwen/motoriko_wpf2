@@ -16,9 +16,6 @@ using motoriko_wpf2.Pages;
 
 namespace motoriko_wpf2
 {
-    /// <summary>
-    /// Логика взаимодействия для MainWindow.xaml
-    /// </summary>
     public partial class MainWindow : Window
     {
         public MainWindow()
@@ -30,6 +27,11 @@ namespace motoriko_wpf2
         private void btnBack_Click(object sender, RoutedEventArgs e)
         {
             FrmMain.GoBack();
+
+            if (FrmMain.Content is Autho authoPage)
+            {
+                authoPage.ResetFields();
+            }
         }
 
         private void FrmMain_ContentRendered(object sender, EventArgs e)
